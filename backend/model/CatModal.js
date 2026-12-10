@@ -24,6 +24,10 @@ const CategorySchema = new Schema({
     type: Boolean,
     default: true,
   },
+  sortOrder: {
+    type: Number,
+    default: 0,
+  },
 });
 
 module.exports = Category = mongoose.model("category", CategorySchema);
