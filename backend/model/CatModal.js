@@ -20,6 +20,10 @@ const CategorySchema = new Schema({
   slug: {
     type: String,
   },
+  isActive: {
+    type: Boolean,
+    default: true,
+  },
 });
 
 module.exports = Category = mongoose.model("category", CategorySchema);
